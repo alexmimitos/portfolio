@@ -43,6 +43,7 @@ body.dark-mode {
    Base typography and layout
    ========================================= */
 body {
+  background: linear-gradient(135deg, #1E5631, #0f2027);
   font-family: var(--font-main);
   margin: 0;
   padding: 0;
